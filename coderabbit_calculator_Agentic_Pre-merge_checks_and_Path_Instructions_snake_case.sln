@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "coderabbit_calculator_Agentic_Pre-merge_checks_and_Path_Instructions_snake_case", "coderabbit_calculator_Agentic_Pre-merge_checks_and_Path_Instructions_snake_case.csproj", "{45BE6403-2E7F-1A30-AB16-0BCF79B878AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{45BE6403-2E7F-1A30-AB16-0BCF79B878AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45BE6403-2E7F-1A30-AB16-0BCF79B878AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45BE6403-2E7F-1A30-AB16-0BCF79B878AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45BE6403-2E7F-1A30-AB16-0BCF79B878AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {34748AF3-2057-4EBC-8B28-9BFC1D1433F5}
+	EndGlobalSection
+EndGlobal
